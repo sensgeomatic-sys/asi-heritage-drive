@@ -38,8 +38,8 @@
 </div>
 <iframe id="app" credentialless title="SENS Geomatic · ASI Heritage Drive" allow="geolocation; clipboard-write; fullscreen" referrerpolicy="no-referrer-when-downgrade"></iframe>
 <script>
-  // The secure drive itself runs on Google Apps Script (sensgeomatic@gmail.com).
-  var APP_URL = 'https://script.google.com/macros/s/AKfycbz3aNE8pKUb96GRduUL6GKqRnwOJT8ptI0IIyMu8p0JvFWtF9D0pCZ59b_aSB20aIgMMw/exec';
+  // The secure drive runs on Google Cloud in Mumbai (asia-south1), project asi-heritage-drive.
+  var APP_URL = 'https://asi-drive-65357tgnka-el.a.run.app/';
   var frame = document.getElementById('app');
   function load() {
     if (!navigator.onLine) { document.body.classList.add('off'); return; }
